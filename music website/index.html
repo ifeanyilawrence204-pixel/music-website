@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Music Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+   
+</head>
+<body>
+
+ 
+  
+    <div class="container">
+
+        <!-- Search Overlay -->
+<div class="search-overlay" id="searchOverlay">
+    <div class="search-container">
+        <input type="text" placeholder="Search for songs, artists, albums..." id="searchInput">
+        <i class="close-btn" id="closeSearch">&times;</i>
+    </div>
+    <div class="search-results" id="searchResults">
+        <!-- Dynamic search results will appear here -->
+    </div>
+</div>
+       
+        <!-- Sidebar -->
+       <aside class="sidebar">
+          <div class="logo">
+            <img src="./images.jpglogo.jpg">
+            PLAYmix
+          </div>
+
+
+
+
+
+          
+    <!-- Top -->
+   <div class="top-section nav-section">
+     <li><i class="fa-solid fa-house"></i> Home</li>
+  <li class="search-link"><i class="fa-solid fa-magnifying-glass"></i> Search</li>
+  <li><i class="fa-solid fa-book"></i> Library</li>
+
+</div>
+    
+    <!-- Library -->
+    <div class="library">
+
+        
+
+        
+
+
+<div class="nav-section">
+    <ul>
+        <li id="playlistToggle">
+             <i class="fa-regular fa-heart"></i> Liked Songs
+           
+        </li>
+
+
+        <!-- DROPDOWN CONTENT -->
+        <div class="playlist-dropdown" id="playlistDropdown">
+             <div class="grid-card2" data-src="./OdumoduBlvck-Ft-Victony-Pity-This-Boy-(TrendyBeatz.com).mp3" data-title="Pity This Boy" data-artist="Odumodublvck">
+              <span>Pity this boy</span>
+             </div>
+            <p><span>.</span></p>
+            <div class="grid-card2" data-src="https://cdn3.mp3gaa.xyz/yorubafiles/wp-content/uploads/2025/11/Omah_Lay_-_Waist.mp3" data-title="Pity This Boy" data-artist="Odumodublvck">
+              <span>WAIST</span>
+             </div>
+            <p>.</p>
+            
+
+             
+
+             
+
+            
+        </div>
+
+      
+    </ul>
+    
+</div>
+      
+
+
+ <!-- Playlist Scroll Area -->
+
+    </div>
+
+</aside> 
+
+        <!-- Main Content -->
+        <main class="content">
+          <div class="user-profile">
+                
+                    <img src="./download.pngpro.png">
+                   
+                </div>
+            <header>
+
+<div class="search-container">
+  <input type="text" id="searchInput" placeholder="Search..." />
+  <button id="searchBtn">🔍</button>
+</div>
+
+
+<!-- Sidebar -->
+
+
+
+                <div class="nav-arrows"></div>
+                
+            </header>
+
+            <section class="grid-section">
+                <h2>Genres</h2>
+
+                    <!---grid 1---->
+                <div class="top-grid">
+                    <!-- Example Grid Item -->
+                    <div class="grid-card">
+                        <div class="img-placeholder">
+                             <img src="./download.jpgpop.jpg">
+                        </div>
+                        <p>Pop Music</p>
+                    </div>
+                    <!-- Repeat for 6 items total -->
+                    <div class="grid-card"><div class="img-placeholder">
+                         <img src="./download.jpgrock.jpg">
+                    </div><p>Rock Music</p>
+                </div>
+                    <div class="grid-card"><div class="img-placeholder">
+                         <img src="./download.jpghip.jpg">
+                    </div><p>Hip Hop / Rap</p></div>
+                     <div class="grid-card"><div class="img-placeholder">
+                         <img src="./download.jpgjazz.jpg">
+                     </div><p>Jazz</p></div>
+                      <div class="grid-card"><div class="img-placeholder">
+                         <img src="./download.jpregg.jpg">
+                      </div><p>Reggae</p></div>
+                       <div class="grid-card">
+                        <div class="img-placeholder">
+                             <img src="./download.jpcountry.jpg">
+                        </div>
+                        <p>Country Music</p>
+                    </div>
+                  
+                </div>
+                
+                
+
+            <!---grid 2---->
+                <h2>Recommended for today</h2>
+
+<div class="top-grid2">
+    <div class="grid-card2" data-src="./OdumoduBlvck-Ft-Victony-Pity-This-Boy-(TrendyBeatz.com).mp3" data-title="Pity This Boy" data-artist="Odumodublvck">
+  <div class="img-placeholder2">
+    <img src="./download3.jpg">
+    <div class="grid-card-content">
+      <h5>Pity This Boy <span><br>Odumodublvck</span></h5>
+    </div>
+  </div>
+</div>
+     <div class="grid-card2"
+   data-src="https://cdn3.mp3gaa.xyz/yorubafiles/wp-content/uploads/2025/11/Omah_Lay_-_Waist.mp3"
+     data-title="WAIST"
+     data-artist="Omah Lay">
+  <div class="img-placeholder2">
+    <img src="./download.jpg--.jpg">
+    <div class="grid-card-content">
+      <h5>WAIST <span><br>Omah Lay</span></h5>
+    </div>
+  </div>
+</div>
+
+
+        <div class="grid-card2"
+     data-src="./Shenseea_Ft_WizKid_-_Work_Me_Out.mp3"
+     data-title="Work Me Out"
+     data-artist="Shenseea ft.Wiskid">
+  <div class="img-placeholder2">
+    <img src="./images.jpgou.jpg">
+    <div class="grid-card-content">
+      <h5>Wout Me Out <span><br>Shenseea ft. Wiskid</span></h5>
+    </div>
+  </div>
+</div>
+
+     <div class="grid-card2"
+     data-src="https://dl.mixzetu.com/uploads/Black%20Coco%20ft%20Seppo%20-%20Magical.mp3"
+     data-title="MAGICAL"
+     data-artist="Black Coco & Seppo">
+  <div class="img-placeholder2">
+    <img src="./download.jpg==.jpg">
+    <div class="grid-card-content">
+      <h5>MAGICAL <span><br>Black Coco & Seppo</span></h5>
+    </div>
+  </div>
+</div>
+
+    <div class="grid-card2"
+     data-src="https://9javista.com.ng/wp-content/uploads/2021/03/ice-prince-kolo-ft-oxlade_77.mp3"
+     data-title="KOLO"
+     data-artist="ice prince ft oxlade">
+  <div class="img-placeholder2">
+    <img src="./download.jpg1.jpg">
+    <div class="grid-card-content">
+      <h5>KOLO <span><br>ice prince ft oxlade</span></h5>
+    </div>
+  </div>
+</div>
+
+      <div class="grid-card2"
+     data-src="./Shallipopi_-_Gbefun_Fine_Shit__Tunesloaded.com.ng.mp3"
+     data-title="GBEFUN(FINE SHIT)"
+     data-artist="Shallipopi">
+  <div class="img-placeholder2">
+    <img src="./download.jpg111.jpg">
+    <div class="grid-card-content">
+      <h5>GBEFUN(FINE SHIT) <span><br>Shallipopi</span></h5>
+    </div>
+  </div>
+</div>
+
+
+     <div class="grid-card2"
+     data-src="/music/options.mp3"
+     data-title="OPTION"
+     data-artist="NSG(ft. Tion Wayne)">
+  <div class="img-placeholder2">
+    <img src="./download.jpg00.jpg">
+    <div class="grid-card-content">
+      <h5>OPTION<span><br>NSG(ft. Tion Wayne)</span></h5>
+    </div>
+  </div>
+</div>
+
+
+ <div class="grid-card3"
+     data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+     data-title="BODY(DANCE)"
+     data-artist="Ckay ft.Mavo">
+  <div class="img-placeholder3">
+    <img src="./images.jpg9.jpg">
+    <div class="grid-card-content">
+      <h5>BODY(DANCE) <span><br>Ckay(mavo)</span></h5>
+    </div>
+  </div>
+</div>
+
+    </div>
+
+
+
+
+            <!---grid 3---->
+                <h3>Recently played</h3>
+
+<div class="top-grid3">
+            <div class="grid-card2"
+data-src="https://cdn3.mp3gaa.xyz/yorubafiles/wp-content/uploads/2025/11/Omah_Lay_-_Waist.mp3"
+     data-title="WAIST"
+     data-artist="Omah Lay">
+  <div class="img-placeholder2">
+    <img src="./download.jpg--.jpg">
+    <div class="grid-card-content">
+      <h5>WAIST <span><br>Omah Lay</span></h5>
+    </div>
+  </div>
+</div>
+
+
+   <div class="grid-card3"
+     data-src="https://www.trendyloaded.ng/wp-content/uploads/2025/10/ckay-mavo-body-danz.mp3"
+     data-title="ASAP"
+     data-artist="Shallipopi">
+  <div class="img-placeholder3">
+    <img src="./images.jpg9.jpg">
+    <div class="grid-card-content">
+      <h5>BODY(DANCE) <span><br>Ckay(mavo)</span></h5>
+    </div>
+  </div>
+</div>
+
+
+         <div class="grid-card3" data-src="./OdumoduBlvck-Ft-Victony-Pity-This-Boy-(TrendyBeatz.com).mp3" data-title="Pity This Boy" data-artist="Odumodublvck">
+  <div class="img-placeholder3">
+    <img src="./download3.jpg">
+    <div class="grid-card-content">
+      <h5>Pity This Boy <span><br>Odumodublvck</span></h5>
+    </div>
+  </div>
+</div>
+
+     <div class="grid-card3">
+        <div class="img-placeholder3">
+            <img src="./download4.jpg">
+            <div class="grid-card-content">
+                 <h5>MONTAGEM ALQUIMIA <span><br>h6itam,n7san7os</span></h5>
+            </div>
+        </div>
+       
+    </div>
+
+   <div class="grid-card3">
+        <div class="img-placeholder3">
+            <img src="./images5.jpg">
+            <div class="grid-card-content">
+                 <h5>MEIA NOITE  <span><br>OTVphonk,ZERTAL</span></h5>
+            </div>
+        </div>
+       
+    </div>
+       <div class="grid-card3">
+        <div class="img-placeholder3">
+            <img src="./download6.jpg">
+            <div class="grid-card-content">
+                 <h5>VISION <span><br>UdieNnx,HXVSAGE</span></h5>
+            </div>
+        </div>
+       
+    </div>
+
+
+     <div class="grid-card3"
+     data-src="/music/options.mp3"
+     data-title="OPTION"
+     data-artist="NSG(ft. Tion Wayne)">
+  <div class="img-placeholder3">
+    <img src="./download.jpg00.jpg">
+    <div class="grid-card-content">
+      <h5>OPTION<span><br>NSG(ft. Tion Wayne)</span></h5>
+    </div>
+  </div>
+</div>
+
+
+ <div class="grid-card3"
+     data-src="./Shallipopi_-_Gbefun_Fine_Shit__Tunesloaded.com.ng.mp3"
+     data-title="ASAP"
+     data-artist="Shallipopi">
+  <div class="img-placeholder3">
+    <img src="./download.jpg111.jpg">
+    <div class="grid-card-content">
+      <h5>GBEFUN(FINE SHIT) <span><br>Shallipopi</span></h5>
+    </div>
+  </div>
+</div>
+
+
+    </div>
+
+
+
+
+    
+            <!---grid 4---->
+                <h2>Trending albums for you</h2>
+
+<div class="top-grid2">
+     <div class="grid-card2"
+     data-src="https://dl.mixzetu.com/uploads/Black%20Coco%20ft%20Seppo%20-%20Magical.mp3"
+     data-title="MAGICAL"
+     data-artist="Black Coco & Seppo">
+  <div class="img-placeholder2">
+    <img src="./download.jpg==.jpg">
+    <div class="grid-card-content">
+      <h5>MAGICAL <span><br>Black Coco & Seppo</span></h5>
+    </div>
+  </div>
+</div>
+
+     <div class="grid-card2"
+     data-src="https://tunesloaded.com/wp-content/uploads/2024/04/Shallipopi_-_ASAP_Tunesloaded.com.mp3"
+     data-title="ASAP"
+     data-artist="Shallipopi">
+  <div class="img-placeholder2">
+    <img src="./download2.jpg">
+    <div class="grid-card-content">
+      <h5>ASAP <span><br>Shallipopi</span></h5>
+    </div>
+  </div>
+</div>
+
+
+         <div class="grid-card2"
+data-src="https://cdn3.mp3gaa.xyz/yorubafiles/wp-content/uploads/2025/11/Omah_Lay_-_Waist.mp3"
+     data-title="WAIST"
+     data-artist="Omah Lay">
+  <div class="img-placeholder2">
+    <img src="./download.jpg--.jpg">
+    <div class="grid-card-content">
+      <h5>WAIST <span><br>Omah Lay</span></h5>
+    </div>
+  </div>
+</div>
+
+     <div class="grid-card2">
+        <div class="img-placeholder2">
+            <img src="./download4.jpg">
+            <div class="grid-card-content">
+                 <h5>MONTAGEM ALQUIMIA <span><br>h6itam,n7san7os</span></h5>
+            </div>
+        </div>
+       
+    </div>
+
+   <div class="grid-card2"
+     data-src="./Shenseea_Ft_WizKid_-_Work_Me_Out.mp3"
+     data-title="Work Me Out"
+     data-artist="Shenseea">
+  <div class="img-placeholder2">
+    <img src="./images.jpgou.jpg">
+    <div class="grid-card-content">
+      <h5>Wout Me Out <span><br>Shenseea ft. Wiskid</span></h5>
+    </div>
+  </div>
+</div>
+       <div class="grid-card2">
+        <div class="img-placeholder2">
+            <img src="./download6.jpg">
+            <div class="grid-card-content">
+                 <h5>VISION <span><br>UdieNnx,HXVSAGE</span></h5>
+            </div>
+        </div>
+       
+    </div>
+
+
+    <div class="grid-card2">
+        <div class="img-placeholder2">
+            <img src="./download.jpg00.jpg">
+            <div class="grid-card-content">
+                 <h5>OPTION <span><br>NSG( ft. Tion Wayne)</span></h5>
+            </div>
+        </div>
+       
+    </div>
+
+
+<div class="grid-card2">
+        <div class="img-placeholder2">
+            <img src="./download.jpg111.jpg">
+            <div class="grid-card-content">
+                 <h5>GBEFUN(FINE SHIT)<span><br>Shallipopi</span></h5>
+            </div>
+        </div>
+       
+    </div>
+
+
+    </div>
+
+
+
+
+     <!---grid 5---->
+        <h2>albums featuring songs you like</h2>
+
+<div class="top-grid2">
+    <div class="grid-card2">
+        <div class="img-placeholder2">
+            <img src="./download1 (1).jpg">
+            <div class="grid-card-content">
+                 <h5>BLACK SHEEPIZEN(The 13th Disciple) <span><br>TUFF KING</span></h5>
+            </div>
+        </div>
+       
+    </div>
+
+    <div class="grid-card2"
+     data-src="https://tunesloaded.com/wp-content/uploads/2024/04/Shallipopi_-_ASAP_Tunesloaded.com.mp3"
+     data-title="ASAP"
+     data-artist="Shallipopi">
+  <div class="img-placeholder2">
+    <img src="./download2.jpg">
+    <div class="grid-card-content">
+      <h5>ASAP <span><br>Shallipopi</span></h5>
+    </div>
+  </div>
+</div>
+
+
+          <div class="grid-card3" data-src="./OdumoduBlvck-Ft-Victony-Pity-This-Boy-(TrendyBeatz.com).mp3" data-title="Pity This Boy" data-artist="Odumodublvck">
+  <div class="img-placeholder3">
+    <img src="./download3.jpg">
+    <div class="grid-card-content">
+      <h5>Pity This Boy <span><br>Odumodublvck</span></h5>
+    </div>
+  </div>
+</div>
+
+     <div class="grid-card2">
+        <div class="img-placeholder2">
+            <img src="./download4.jpg">
+            <div class="grid-card-content">
+                 <h5>MONTAGEM ALQUIMIA <span><br>h6itam,n7san7os</span></h5>
+            </div>
+        </div>
+       
+    </div>
+
+    <div class="grid-card2"
+     data-src="https://dl.mixzetu.com/uploads/Black%20Coco%20ft%20Seppo%20-%20Magical.mp3"
+     data-title="MAGICAL"
+     data-artist="Black Coco & Seppo">
+  <div class="img-placeholder2">
+    <img src="./download.jpg==.jpg">
+    <div class="grid-card-content">
+      <h5>MAGICAL <span><br>Black Coco & Seppo</span></h5>
+    </div>
+  </div>
+</div>
+
+       <div class="grid-card2"
+     data-src="https://www.tunesloaded.com.ng/wp-content/uploads/2025/11/Omah_Lay_-_Waist_Tunesloaded.com.ng.mp3"
+     data-title="WAIST"
+     data-artist="Omah Lay">
+  <div class="img-placeholder2">
+    <img src="./download.jpg--.jpg">
+    <div class="grid-card-content">
+      <h5>WAIST <span><br>Omah Lay</span></h5>
+    </div>
+  </div>
+</div>
+
+
+    <div class="grid-card2">
+        <div class="img-placeholder2">
+            <img src="./download.jpg00.jpg">
+            <div class="grid-card-content">
+                 <h5>OPTION <span><br>NSG( ft. Tion Wayne)</span></h5>
+            </div>
+        </div>
+       
+    </div>
+
+
+ <div class="grid-card2"
+     data-src="https://www.tunesloaded.com.ng/wp-content/uploads/2025/09/Shallipopi_-_Na_So_Tunesloaded.com.ng.mp3"
+     data-title="WAIST"
+     data-artist="Omah Lay">
+  <div class="img-placeholder2">
+    <img src="./download.jpg12.jpg">
+    <div class="grid-card-content">
+      <h5>NA SO <span><br>Shallipopi</span></h5>
+    </div>
+  </div>
+</div>
+
+
+    </div>
+
+
+
+            </section>
+
+<section class="playlist-page" id="playlistPage" style="display:none;">
+
+    <!-- HEADER -->
+    <div class="playlist-header">
+        <img src="./download2.jpg" alt="playlist cover">
+        <div>
+            <p>Playlist</p>
+            <h1>Liked Songs</h1>
+            <span>20 songs</span>
+        </div>
+    </div>
+
+    <!-- SONG LIST -->
+    <div class="playlist-songs">
+        <div class="song-row"
+            data-src="https://tunesloaded.com/wp-content/uploads/2024/04/Shallipopi_-_ASAP_Tunesloaded.com.mp3"
+            data-title="ASAP"
+            data-artist="Shallipopi">
+
+            <p>1</p>
+            <span>ASAP - Shallipopi</span>
+        </div>
+
+        <div class="song-row"
+            data-src="https://citytrend.com.ng/wp-content/uploads/2025/11/Omah-Lay-Waist.mp3"
+            data-title="Waist"
+            data-artist="Omah Lay">
+
+            <p>2</p>
+            <span>Waist - Omah Lay</span>
+        </div>
+
+    </div>
+</section>
+
+            
+
+
+
+
+
+        </main>
+
+
+
+        <!-- User Sidebar -->
+
+
+     
+       
+
+        <!-- Bottom Player Bar -->
+       <footer class="player">
+
+    <!-- LEFT (Song Info) -->
+    <div class="player-left">
+        <img src="./download2.jpg" alt="cover">
+        <div class="song-info">
+            <h4>Work Me Out</h4>
+            <p>Shenseea Ft. Wizkid</p>
+        </div>
+        <i class="fa-regular fa-heart"></i>
+    </div>
+
+    <!-- CENTER (Controls) -->
+    <div class="player-center">
+        <div class="control-buttons">
+            <i class="fa-solid fa-shuffle"></i>
+            <i class="fa-solid fa-backward-step"></i>
+           <button class="play-btn" id="playBtn">
+    <i class="fa-solid fa-play" id="playIcon"></i>
+</button>
+            <i class="fa-solid fa-forward-step"></i>
+            <i class="fa-solid fa-repeat"></i>
+        </div>
+
+        <div class="progress-bar">
+            <span id="currentTime">0:00</span>
+            <input type="range" id="progress" value="0" min="0" max="100">
+            <span id="duration">0:00</span>
+        </div>
+    </div>
+
+    <!-- RIGHT (Volume) -->
+    <div class="player-right">
+        <i class="fa-solid fa-list"></i>
+        <i class="fa-solid fa-computer"></i>
+        <i class="fa-solid fa-volume-high"></i>
+        <input type="range">
+    </div>
+
+</footer>
+        <div class="line">
+
+        </div>
+    </div>
+
+<audio id="audio-player" src="./Shenseea_Ft_WizKid_-_Work_Me_Out.mp3"></audio>
+   <script>
+const audio = document.getElementById("audio-player");
+const playBtn = document.getElementById("playBtn");
+const playIcon = document.getElementById("playIcon");
+const progress = document.getElementById("progress");
+const currentTimeEl = document.getElementById("currentTime");
+const durationEl = document.getElementById("duration");
+const volumeSlider = document.querySelector(".player-right input");
+
+// Example playlist (replace with your own files)
+const playlist = [
+    "./OdumoduBlvck-Ft-Victony-Pity-This-Boy-(TrendyBeatz.com).mp3",
+    "./Shenseea_Ft_WizKid_-_Work_Me_Out.mp3",
+    "./Shallipopi_-_ASAP_Tunesloaded.com.mp3",
+    "./Shallipopi_-_Gbefun_Fine_Shit__Tunesloaded.com.ng.mp3",
+    "./music/Omah-Lay-Waist.mp3"
+    
+];
+let currentTrack = 0;
+
+// LOAD TRACK
+function loadTrack(index) {
+    audio.src = playlist[index];
+    audio.load();
+    audio.play()
+        .then(() => playIcon.classList.replace("fa-play", "fa-pause"))
+        .catch(err => console.error("Play failed:", err));
+}
+
+// PLAY / PAUSE BUTTON
+playBtn.addEventListener("click", () => {
+    if (audio.paused) {
+        audio.play()
+            .then(() => playIcon.classList.replace("fa-play", "fa-pause"))
+            .catch(err => console.error("Play failed:", err));
+    } else {
+        audio.pause();
+        playIcon.classList.replace("fa-pause", "fa-play");
+    }
+});
+
+// FORMAT TIME
+function formatTime(time) {
+    let minutes = Math.floor(time / 60);
+    let seconds = Math.floor(time % 60);
+    if (seconds < 10) seconds = "0" + seconds;
+    return `${minutes}:${seconds}`;
+}
+
+// UPDATE PROGRESS BAR
+audio.addEventListener("timeupdate", () => {
+    if (!audio.duration) return;
+    const progressPercent = (audio.currentTime / audio.duration) * 100;
+    progress.value = progressPercent;
+    currentTimeEl.textContent = formatTime(audio.currentTime);
+    progress.style.background = `linear-gradient(to right, #1db954 ${progressPercent}%, #535353 ${progressPercent}%)`;
+});
+
+// SET DURATION
+audio.addEventListener("loadedmetadata", () => {
+    durationEl.textContent = formatTime(audio.duration);
+});
+
+// SEEK AUDIO
+progress.addEventListener("input", () => {
+    if (!audio.duration) return;
+    audio.currentTime = (progress.value / 100) * audio.duration;
+});
+
+// VOLUME CONTROL
+volumeSlider.addEventListener("input", () => {
+    audio.volume = volumeSlider.value / 100;
+});
+
+// FORWARD / BACKWARD (example)
+document.querySelector(".fa-forward-step").addEventListener("click", () => {
+    currentTrack = (currentTrack + 1) % playlist.length;
+    loadTrack(currentTrack);
+});
+
+document.querySelector(".fa-backward-step").addEventListener("click", () => {
+    currentTrack = (currentTrack - 1 + playlist.length) % playlist.length;
+    loadTrack(currentTrack);
+});
+
+// OPTIONAL: Auto-play next track when current ends
+audio.addEventListener("ended", () => {
+    currentTrack = (currentTrack + 1) % playlist.length;
+    loadTrack(currentTrack);
+});
+
+// INITIALIZE
+loadTrack(currentTrack);
+
+
+
+// SELECT ALL MUSIC CARDS
+const musicCards = document.querySelectorAll(".grid-card2, .grid-card3");
+
+// CLICK EVENT FOR EACH CARD
+musicCards.forEach(card => {
+    card.addEventListener("click", () => {
+        const songSrc = card.getAttribute("data-src");
+        const songTitle = card.getAttribute("data-title");
+        const songArtist = card.getAttribute("data-artist");
+
+        if (!songSrc) return; // skip if no audio
+
+        // Update audio
+        audio.src = songSrc;
+        audio.play().then(() => {
+            playIcon.classList.replace("fa-play", "fa-pause");
+        }).catch(err => console.error("Play failed:", err));
+
+        // Update song info in player
+        document.querySelector(".song-info h4").textContent = songTitle;
+        document.querySelector(".song-info p").textContent = songArtist;
+    });
+
+    
+    
+
+    
+});
+
+
+
+
+
+
+const playlistToggle = document.getElementById("playlistToggle");
+const dropdown = document.getElementById("playlistDropdown");
+
+playlistToggle.addEventListener("click", () => {
+    dropdown.classList.toggle("active");
+});
+
+
+const likedBtn = document.getElementById("likedSongsBtn");
+const mainContent = document.querySelector(".grid-section");
+const playlistPage = document.getElementById("playlistPage");
+
+likedBtn.addEventListener("click", () => {
+    mainContent.style.display = "none";
+    playlistPage.style.display = "block";
+});
+
+
+const songRows = document.querySelectorAll(".song-row");
+
+songRows.forEach(row => {
+    row.addEventListener("click", () => {
+        const src = row.getAttribute("data-src");
+        const title = row.getAttribute("data-title");
+        const artist = row.getAttribute("data-artist");
+
+        audio.src = src;
+        audio.play();
+
+        document.querySelector(".song-info h4").textContent = title;
+        document.querySelector(".song-info p").textContent = artist;
+    });
+
+    // Open search overlay
+const searchOverlay = document.getElementById('searchOverlay');
+const searchInput = document.getElementById('searchInput');
+document.querySelector('.search-icon').addEventListener('click', () => {
+    searchOverlay.classList.add('active');
+    searchInput.focus();
+});
+
+// Close search overlay
+document.getElementById('closeSearch').addEventListener('click', () => {
+    searchOverlay.classList.remove('active');
+});
+
+    
+});
+
+const searchContainer = document.querySelector('.search-container');
+const searchInput = document.getElementById('searchInput');
+const searchBtn = document.getElementById('searchBtn');
+
+searchBtn.addEventListener('click', () => {
+  searchContainer.classList.toggle('expanded');
+  if(searchContainer.classList.contains('expanded')){
+    searchInput.focus(); // auto-focus when expanded
+  }
+  
+
+  
+});
+
+const menuBtn = document.getElementById("menuBtn");
+const sidebar = document.querySelector(".sidebar");
+
+menuBtn.addEventListener("click", () => {
+  sidebar.classList.toggle("active");
+});
+
+
+</script>
+
+
+
+</body>
+</html>

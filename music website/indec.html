@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Library</title>
+  <link rel="stylesheet" href="library.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- Hidden Audio Element -->
+<audio id="audio"></audio>
+
+  <div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="logo">
+        PLAYmix
+      </div>
+
+      <ul class="nav-section">
+       <li><a href="index.html " style="color: inherit; text-decoration: none;">
+  <i class="fa-solid fa-house"></i> Home
+</a></li>
+      </ul>
+
+      <h4>Your Playlists</h4>
+      <ul class="playlists">
+        <li>Liked Songs</li>
+        <li>Workout</li>
+        <li>Chill</li>
+        <li>Party</li>
+      </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+      <header>
+        <h2>Library</h2>
+        <div class="search-container" id="searchBar">
+          <input type="text" placeholder="Search..." id="searchInput">
+          <button id="searchBtn"><i class="fa-solid fa-magnifying-glass "></i></button>
+        </div>
+      </header>
+
+      <!-- GENRES -->
+      <section class="genres-section">
+        <h3>Genres</h3>
+        <div class="genres-grid">
+          <div class="genre-card">Pop</div>
+          <div class="genre-card">Rock</div>
+          <div class="genre-card">Hip Hop</div>
+          <div class="genre-card">Jazz</div>
+          <div class="genre-card">Classical</div>
+          <div class="genre-card">Reggae</div>
+          <div class="genre-card">Country</div>
+          <div class="genre-card">Electronic</div>
+        </div>
+      </section>
+
+      <!-- RECENTLY PLAYED -->
+      <section class="recently-played">
+        <h3>Recently Played</h3>
+        <div class="songs-grid">
+          <div class="song-card">
+            <img src="images/song1.jpg" alt="Song 1">
+            <p>Pity This Boy</p>
+            <span>Odumodublvck</span>
+          </div>
+          <div class="song-card">
+            <img src="images/song2.jpg" alt="Song 2">
+            <p>WAIST</p>
+            <span>Omah Lay</span>
+          </div>
+          <div class="song-card">
+            <img src="images/song3.jpg" alt="Song 3">
+            <p>Magical</p>
+            <span>Black Coco</span>
+          </div>
+          <div class="song-card">
+            <img src="images/song4.jpg" alt="Song 4">
+            <p>Work Me Out</p>
+            <span>Shenseea</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+
+
+
+  
+
+  <script>
+const audio = document.getElementById('audio');
+const playBtn = document.getElementById('playBtn');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const progress = document.getElementById('progress');
+const currentTimeEl = document.getElementById('currentTime');
+const durationEl = document.getElementById('duration');
+const playerTitle = document.getElementById('playerTitle');
+const playerArtist = document.getElementById('playerArtist');
+const playerImg = document.getElementById('playerImg');
+const volumeSlider = document.getElementById('volume');
+
+// Your songs list
+const songs = [
+  {
+    title: "Pity This Boy",
+    artist: "Odumodublvck",
+    src: "./OdumoduBlvck-Ft-Victony-Pity-This-Boy-(TrendyBeatz.com).mp3",
+    img: "images/song1.jpg"
+  },
+  {
+    title: "WAIST",
+    artist: "Omah Lay",
+    src: "https://cdn3.mp3gaa.xyz/yorubafiles/wp-content/uploads/2025/11/Omah_Lay_-_Waist.mp3",
+    img: "images/song2.jpg"
+  },
+  {
+    title: "Magical",
+    artist: "Black Coco",
+    src: "https://dl.mixzetu.com/uploads/Black%20Coco%20ft%20Seppo%20-%20Magical.mp3",
+    img: "images/song3.jpg"
+  }
+];
+
+let currentSong = 0;
+
+// Load a song
+function loadSong(index) {
+  const song = songs[index];
+  audio.src = song.src;
+  playerTitle.textContent = song.title;
+  playerArtist.textContent = song.artist;
+  playerImg.src = song.img;
+}
+
+// Play / Pause
+playBtn.addEventListener('click', () => {
+  if (audio.paused) {
+    audio.play();
+    playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+  } else {
+    audio.pause();
+    playBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+  }
+});
+
+// Next / Previous
+nextBtn.addEventListener('click', () => {
+  currentSong = (currentSong + 1) % songs.length;
+  loadSong(currentSong);
+  audio.play();
+  playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+});
+
+prevBtn.addEventListener('click', () => {
+  currentSong = (currentSong - 1 + songs.length) % songs.length;
+  loadSong(currentSong);
+  audio.play();
+  playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+});
+
+// Progress Bar
+audio.addEventListener('timeupdate', () => {
+  if(audio.duration){
+    const progressPercent = (audio.currentTime / audio.duration) * 100;
+    progress.value = progressPercent;
+
+    // Update times
+    let min = Math.floor(audio.currentTime / 60);
+    let sec = Math.floor(audio.currentTime % 60);
+    if(sec < 10) sec = '0' + sec;
+    currentTimeEl.textContent = `${min}:${sec}`;
+
+    let durMin = Math.floor(audio.duration / 60);
+    let durSec = Math.floor(audio.duration % 60);
+    if(durSec < 10) durSec = '0' + durSec;
+    durationEl.textContent = `${durMin}:${durSec}`;
+  }
+});
+
+// Seek
+progress.addEventListener('input', () => {
+  audio.currentTime = (progress.value / 100) * audio.duration;
+});
+
+// Volume
+volumeSlider.addEventListener('input', () => {
+  audio.volume = volumeSlider.value;
+});
+
+// Initial load
+loadSong(currentSong);
+</script>
+
+
+
+
+    <!-- PLAYER -->
+<div class="player">
+  <!-- Left: Song Info -->
+  <div class="player-left">
+    <img id="playerImg" src="images/song1.jpg" alt="cover">
+    <div class="song-info">
+      <h4 id="playerTitle">Pity This Boy</h4>
+      <p id="playerArtist">Odumodublvck</p>
+    </div>
+  </div>
+
+  <!-- Center: Controls -->
+  <div class="player-center">
+    <div class="control-buttons">
+      <i id="prevBtn" class="fa-solid fa-backward"></i>
+      <button id="playBtn" class="play-btn"><i class="fa-solid fa-play"></i></button>
+      <i id="nextBtn" class="fa-solid fa-forward"></i>
+    </div>
+    <div class="progress-bar">
+      <span id="currentTime">0:00</span>
+      <input type="range" id="progress" value="0" min="0" max="100">
+      <span id="duration">0:00</span>
+    </div>
+  </div>
+
+  <!-- Right: Volume -->
+  <div class="player-right">
+    <i class="fa-solid fa-volume-high"></i>
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+  </div>
+</div>
+
+
+
+</body>
+</html>
